@@ -1,0 +1,46 @@
+version: 2
+
+models:
+  - name: dim_orgao
+    description: "Dimensão de órgãos públicos licitantes"
+    columns:
+      - name: orgao_sk
+        tests:
+          - not_null
+          - unique
+      - name: orgao
+        tests:
+          - not_null
+
+  - name: dim_municipio
+    description: "Dimensão de municípios"
+    columns:
+      - name: municipio_sk
+        tests:
+          - not_null
+          - unique
+      - name: municipio
+        tests:
+          - not_null
+
+  - name: dim_modalidade
+    description: "Dimensão de modalidades de licitação"
+    columns:
+      - name: modalidade_sk
+        tests:
+          - not_null
+          - unique
+      - name: modalidade
+        tests:
+          - not_null
+
+  - name: dim_amparo_legal
+    description: "Dimensão de amparos legais"
+    columns:
+      - name: amparo_legal_sk
+        tests:
+          - not_null
+          - unique
+      - name: amparo_legal
+        tests:
+          - not_null

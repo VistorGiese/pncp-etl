@@ -1,0 +1,19 @@
+# Banco de dados (regenerável via loader.py)
+data/*.duckdb
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Estado temporário do scraper
+pncp_scraper/output/progresso.json
+
+# Artefatos do dbt (regeneráveis via dbt run)
+transform/dbt_pncp/target/
+transform/dbt_pncp/dbt_packages/
+transform/dbt_pncp/logs/
+
+# Variáveis de ambiente
+.env
+.env.*

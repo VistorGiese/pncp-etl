@@ -1,0 +1,38 @@
+version: 2
+
+models:
+  - name: stg_licitacoes
+    description: "Licitações extraídas do PNCP — dados limpos e tipados"
+    columns:
+      - name: numero_controle
+        tests:
+          - not_null
+          - unique
+
+  - name: stg_itens
+    description: "Itens de cada licitação"
+    columns:
+      - name: numero_controle
+        tests:
+          - not_null
+
+  - name: stg_arquivos
+    description: "Arquivos e documentos anexados às licitações"
+    columns:
+      - name: numero_controle
+        tests:
+          - not_null
+
+  - name: stg_historico
+    description: "Log de alterações das licitações"
+    columns:
+      - name: numero_controle
+        tests:
+          - not_null
+
+  - name: stg_contratos
+    description: "Contratos firmados"
+    columns:
+      - name: numero_controle
+        tests:
+          - not_null

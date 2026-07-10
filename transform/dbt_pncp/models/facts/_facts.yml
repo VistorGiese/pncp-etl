@@ -1,0 +1,38 @@
+version: 2
+
+models:
+  - name: fct_licitacoes
+    description: "Tabela fato de licitações com FKs para todas as dimensões"
+    columns:
+      - name: numero_controle
+        tests:
+          - not_null
+          - unique
+      - name: orgao_sk
+        tests:
+          - relationships:
+              arguments:
+                to: ref('dim_orgao')
+                field: orgao_sk
+      - name: municipio_sk
+        tests:
+          - relationships:
+              arguments:
+                to: ref('dim_municipio')
+                field: municipio_sk
+      - name: modalidade_sk
+        tests:
+          - relationships:
+              arguments:
+                to: ref('dim_modalidade')
+                field: modalidade_sk
+
+  - name: fct_itens
+    description: "Tabela fato de itens de licitações"
+    columns:
+      - name: numero_controle
+        tests:
+          - not_null
+      - name: numero_item
+        tests:
+          - not_null

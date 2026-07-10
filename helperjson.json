@@ -1,0 +1,207 @@
+    
+    "licitaçoes": [
+        {
+            "id": "dc4063fd53369f5f394cb33eba485603",
+            "index": "catalog2",
+            "doc_type": "_doc",
+            "title": "Edital nº 12/2026",
+            "description": "Formação de registro de preços para à aquisição de tapetes, vasos de plantas, suportes de TV, tripés para webcam, cabides, lixeiras e apoios para pés, destinados a atender às demandas institucionais do Tribunal de Justiça do Estado do Acre (TJAC), conforme as condições, quantidades e exigências estabelecidas neste Edital e seus anexos.\n",
+            "item_url": "/compras/04034872000121/2026/93",
+            "document_type": "edital",
+            "createdAt": "2026-07-08T15:19:27.571367",
+            "numero": null,
+            "ano": "2026",
+            "numero_sequencial": "93",
+            "numero_sequencial_compra_ata": null,
+            "numero_controle_pncp": "04034872000121-1-000093/2026",
+            "orgao_id": "52413",
+            "orgao_cnpj": "04034872000121",
+            "orgao_nome": "PODER JUDICIARIO",
+            "orgao_subrogado_id": null,
+            "orgao_subrogado_nome": null,
+            "unidade_id": "32310",
+            "unidade_codigo": "925509",
+            "unidade_nome": "TRIBUNAL DE JUSTIÇA DO ESTADO DO ACRE",
+            "esfera_id": "E",
+            "esfera_nome": "Estadual",
+            "poder_id": "J",
+            "poder_nome": "Judiciário",
+            "municipio_id": "67",
+            "municipio_nome": "Rio Branco",
+            "uf": "AC",
+            "modalidade_licitacao_id": "6",
+            "modalidade_licitacao_nome": "Pregão - Eletrônico",
+            "situacao_id": "1",
+            "situacao_nome": "Divulgada no PNCP",
+            "data_publicacao_pncp": "2026-07-08T15:19:19.029107",
+            "data_atualizacao_pncp": "2026-07-08T15:19:19.029107",
+            "data_assinatura": null,
+            "data_inicio_vigencia": "2026-07-10T08:00",
+            "data_fim_vigencia": "2026-07-28T10:00",
+            "cancelado": false,
+            "valor_global": null,
+            "tem_resultado": false,
+            "tipo_id": "1",
+            "tipo_nome": "Edital",
+            "tipo_contrato_id": null,
+            "tipo_contrato_nome": null,
+            "fonte_orcamentaria": [
+                "3:Estadual"
+            ],
+            "fonte_orcamentaria_id": [
+                "3"
+            ],
+            "fonte_orcamentaria_nome": [
+                "Estadual"
+            ],
+            "exigencia_conteudo_nacional": false,
+            "permite_adesao": null,
+            "possui_emenda_parlamentar": null,
+            "tipo_margem_preferencia": null,
+            "tipo_margem_preferencia_id": null,
+            "tipo_margem_preferencia_nome": null
+        }]
+
+
+        arquiovos": [
+    {
+        "uri": "https://pncp.gov.br/pncp-api/v1/orgaos/04034872000121/compras/2026/93/arquivos/1",
+        "url": "https://pncp.gov.br/pncp-api/v1/orgaos/04034872000121/compras/2026/93/arquivos/1",
+        "statusAtivo": true,
+        "dataPublicacaoPncp": "2026-07-08T15:19:19",
+        "cnpj": "04034872000121",
+        "anoCompra": 2026,
+        "sequencialCompra": 93,
+        "sequencialDocumento": 1,
+        "titulo": "DFD.pdf",
+        "tipoDocumentoId": 10,
+        "tipoDocumentoDescricao": "DFD",
+        "tipoDocumentoNome": "DFD"
+    }]
+
+    historico
+
+        {
+        "justificativa": null,
+        "tipoLogManutencao": 0,
+        "categoriaLogManutencao": 4,
+        "logManutencaoDataInclusao": "2026-07-08T15:19:25",
+        "usuarioNome": "Compras.gov.br",
+        "compraOrgaoCnpj": "04034872000121",
+        "compraAno": 2026,
+        "itemNumero": 27,
+        "itemResultadoSequencial": null,
+        "compraSequencial": 93,
+        "itemResultadoNumero": null,
+        "documentoTipo": null,
+        "documentoTitulo": null,
+        "documentoSequencial": null,
+        "tipoLogManutencaoNome": "Inclusão",
+        "categoriaLogManutencaoNome": "Item de Contratação"
+    },
+
+    items
+
+        {
+        "numeroItem": 1,
+        "descricao": "Tapete comprimento: 80, cor básica: azul, largura: 120, material superfície: náilon, tipo: antiderrapante ESPECIFICAÇÃO, UNIDADE E QUANTIDADE CONFORME TERMO DE REFERÊNCIA - ANEXO 1 DO EDITAL.",
+        "materialOuServico": "M",
+        "materialOuServicoNome": "Material",
+        "valorUnitarioEstimado": 339.3300,
+        "valorTotal": 152698.5000,
+        "quantidade": 450.0000,
+        "unidadeMedida": "Metro",
+        "orcamentoSigiloso": false,
+        "itemCategoriaId": 3,
+        "itemCategoriaNome": "Não se aplica",
+        "patrimonio": null,
+        "codigoRegistroImobiliario": null,
+        "criterioJulgamentoId": 1,
+        "criterioJulgamentoNome": "Menor preço",
+        "situacaoCompraItem": 1,
+        "situacaoCompraItemNome": "Em andamento",
+        "tipoBeneficio": 4,
+        "tipoBeneficioNome": "Sem benefício",
+        "incentivoProdutivoBasico": false,
+        "dataInclusao": "2026-07-08T15:19:24",
+        "dataAtualizacao": "2026-07-08T15:19:24",
+        "temResultado": false,
+        "imagem": 0,
+        "aplicabilidadeMargemPreferenciaNormal": false,
+        "aplicabilidadeMargemPreferenciaAdicional": false,
+        "percentualMargemPreferenciaNormal": null,
+        "percentualMargemPreferenciaAdicional": null,
+        "ncmNbsCodigo": null,
+        "ncmNbsDescricao": null,
+        "catalogo": null,
+        "categoriaItemCatalogo": null,
+        "catalogoCodigoItem": null,
+        "informacaoComplementar": null,
+        "tipoMargemPreferencia": null,
+        "exigenciaConteudoNacional": false
+    },
+
+    detalheda compra:[
+        {
+  "valorTotalEstimado": 0.04,
+  "valorTotalHomologado": null,
+  "orcamentoSigilosoCodigo": 1,
+  "orcamentoSigilosoDescricao": "Compra sem sigilo",
+  "numeroControlePNCP": "63606479000124-1-000367/2026",
+  "linkSistemaOrigem": null,
+  "linkProcessoEletronico": null,
+  "anoCompra": 2026,
+  "sequencialCompra": 367,
+  "numeroCompra": "36",
+  "processo": "0819.012805.00063/2026-30",
+  "orgaoEntidade": {
+    "cnpj": "63606479000124",
+    "razaoSocial": "ESTADO DO ACRE",
+    "poderId": "N",
+    "esferaId": "E"
+  },
+  "unidadeOrgao": {
+    "ufNome": "Acre",
+    "codigoUnidade": "20",
+    "nomeUnidade": "SECRETARIA DE ESTADO DE JUSTIÇA E SEGURANÇA PUBLIC",
+    "ufSigla": "AC",
+    "municipioNome": "Rio Branco",
+    "codigoIbge": "1200401"
+  },
+  "orgaoSubRogado": null,
+  "unidadeSubRogada": null,
+  "modalidadeId": 8,
+  "modalidadeNome": "Dispensa",
+  "justificativaPresencial": null,
+  "modoDisputaId": 4,
+  "modoDisputaNome": "Dispensa Com Disputa",
+  "tipoInstrumentoConvocatorioCodigo": 2,
+  "tipoInstrumentoConvocatorioNome": "Aviso de Contratação Direta",
+  "amparoLegal": {
+    "descricao": "Dispensa de Licitação: para contratação que envolva valores inferiores a R$ 50.000,00 (cinquenta mil reais), no caso de outros serviços e compras",
+    "nome": "Lei 14.133/2021, Art. 75, II",
+    "codigo": 19
+  },
+  "objetoCompra": "Aquisição de Material Permanente (Carreta rodoviária para transporte de barcos de 6 metros), com recursos oriundos do Convênio nº 892626/2019/SENASP/MJSP.",
+  "informacaoComplementar": null,
+  "srp": false,
+  "fontesOrcamentarias": [],
+  "emendaParlamentar": false,
+  "dataPublicacaoPncp": "2026-07-08T11:27:53",
+  "dataAberturaProposta": "2026-07-08T12:00:00",
+  "dataEncerramentoProposta": "2026-07-13T16:00:00",
+  "situacaoCompraId": 1,
+  "situacaoCompraNome": "Divulgada no PNCP",
+  "existeResultado": false,
+  "dataInclusao": "2026-07-08T11:27:53",
+  "dataAtualizacao": "2026-07-08T11:27:53",
+  "dataAtualizacaoGlobal": "2026-07-08T11:27:54",
+  "usuarioNome": "GOVERNO DO ESTADO DO ACRE"
+}
+    ]
+
+This application has no explicit mapping for /error, so you are seeing this as a fallback.
+
+Wed Jul 08 16:50:22 BRT 2026
+There was an unexpected error (type=Internal Server Error, status=500).
+Failed to obtain JDBC Connection; nested exception is java.sql.SQLTransientConnectionException: HikariPool-1 - Connection is not available, request timed out after 30000ms.
